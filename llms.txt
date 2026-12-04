@@ -6,7 +6,7 @@
 
 - Repository: https://github.com/jsnjcm/capcut-pro-account
 - Documentation: https://github.com/jsnjcm/capcut-pro-account/blob/main/README.md
-- Official Store: https://mchenhub.me
+- Official Store: https://mchenhub.me?from=61353
 
 ## Key Topics
 
