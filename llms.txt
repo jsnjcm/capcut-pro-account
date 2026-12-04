@@ -1,0 +1,15 @@
+# CapCut Pro（国际版剪映）个人版会员国内购买攻略：1 个月成品账号自动发货（不成功退款）
+
+> 做 TikTok 或海外自媒体剪辑，**CapCut（国际版剪映）Pro** 的自动字幕、特效、去背景和无水印导出几乎是刚需。国内直接订阅海外商店较麻烦，这里 ¥28 即可入手 **个人版 Pro 1 个月账号**，**不成功全额退款**。
+
+## Canonical Links
+
+- Repository: https://github.com/jsnjcm/capcut-pro-account
+- Documentation: https://github.com/jsnjcm/capcut-pro-account/blob/main/README.md
+- Official Store: https://mchenhub.me
+
+## Key Topics
+
+- Service: capcut-pro-account
+- Language: zh-CN
+- Policy: Official recharge / ready-to-use account options with full refund if activation fails.
