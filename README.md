@@ -8,7 +8,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| CapCut（国际剪映）个人版 Pro 账号 1 个月 | ¥28.00 | 自动发货 | 个人版 1 个月 Pro 会员 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=capcut-pro-account) |
+| CapCut（国际剪映）个人版 Pro 账号 1 个月 | ¥30.00 | 自动发货 | 个人版 1 个月 Pro 会员 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=capcut-pro-account) |
 
 > 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account) 实时显示为准。
 
