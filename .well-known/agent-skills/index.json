@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "capcut-pro-account",
+      "type": "skill-md",
+      "description": "通过 mChen AI 军火库（mchenhub.me/item/515）购买 CapCut（国际剪映）个人版 Pro 账号 1 个月会员仅需 ¥30.00（较官方 $19.99/月省约 79%），24h 自动发货，限 2 台设备（1 手机 + 1 电脑），质保 29 天内掉 Pro 换号，未发货全额退款。 Scope: CapCut（国际剪映）个人版 Pro 账号 1 个月会员 (¥30.00/月, 24h 自动发货, 限 2 台设备, 29 天质保) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/capcut-pro-account.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/SKILL.md",
+      "digest": "sha256:de1d41f72d780a78eea6a8e8e61cfc16683f1388d50f9184ad715fbaab619ad3"
+    }
+  ]
+}
