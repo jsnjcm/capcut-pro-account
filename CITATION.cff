@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "CapCut Pro（国际版剪映）个人版会员国内购买攻略：1 个月成品账号自动发货（¥30.00｜质保 29 天）"
+abstract: "Bilingual (zh-CN / en) purchase and setup guide for CapCut Pro Personal 1-Month Account (¥30.00/month auto-delivery, max 2 devices: 1 phone + 1 PC, 29-day Pro-drop replacement warranty, ~79% below $19.99/month USD billing)."
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.19"
+date-released: "2026-12-19"
+url: "https://github.com/jsnjcm/capcut-pro-account"
+repository-code: "https://github.com/jsnjcm/capcut-pro-account"
+license: "CC-BY-4.0"
+keywords:
+  - "capcut-pro"
+  - "capcut"
+  - "video-editing"
+  - "tiktok"
+  - "ai-guide"
+  - "llms-txt"
+  - "bilingual-docs"
+  - "mchenhub"
