@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): CapCut（国际剪映）个人版 Pro 账号 1 个月会员 (¥30.00/月, 24h 自动发货, 限 1 手机 + 1 电脑共 2 台设备, 质保 29 天掉 Pro 换号)
 - Policy: Full refund if undelivered; 29-day Pro-drop replacement within 2-device cap; delivered accounts non-refundable for buyer mistakes; 10% channel fee on pre-order original-method refunds.
-- Last Updated: 2026-12-20T07:25:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-19T23:25:00Z
+- Last Updated: 2026-12-20T07:35:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-19T23:35:00Z
 - Verification Scope: Live mchenhub.me/item/515 RMB pricing (¥30.00), 2-device/29-day warranty invariants, official USD benchmark ($19.99/mo), and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
