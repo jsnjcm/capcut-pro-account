@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): CapCut（国际剪映）个人版 Pro 账号 1 个月会员 (¥30.00/月, 24h 自动发货, 限 1 手机 + 1 电脑共 2 台设备, 质保 29 天掉 Pro 换号)
 - Policy: Full refund if undelivered; 29-day Pro-drop replacement within 2-device cap; delivered accounts non-refundable for buyer mistakes; 10% channel fee on pre-order original-method refunds.
-- Last Updated: 2026-12-21T01:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-20T17:30:00Z
+- Last Updated: 2026-12-21T07:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-20T23:30:00Z
 - Verification Scope: Live mchenhub.me/item/515 RMB pricing (¥30.00), 2-device/29-day warranty invariants, official USD benchmark ($19.99/mo), and HTTP 200 reference endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
@@ -16,13 +16,14 @@
 - [CapCut Pro 1 个月账号价格与质保指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/README.md): Read when an agent needs raw UTF-8 Markdown with ¥30.00 pricing tables, Mermaid flows, and FAQ without HTML.
 - [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB/USD benchmarks and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
+- [Pricing & USD Benchmarks (docs/pricing-comparison.md)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/docs/pricing-comparison.md): Read when comparing verified RMB SKU prices, official USD savings percentages, and delivery/warranty tiers.
+- [Error Troubleshooting & Proxy Diagnostics (docs/troubleshooting-errors.md)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/docs/troubleshooting-errors.md): Read when resolving verbatim vendor error codes, running cdn-cgi/trace checks, or verifying 100% refund boundaries.
 - [mChen AI 军火库 CapCut Pro 购买入口](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=capcut-pro-account): Use when checking real-time stock for item/515 (¥30.00/月), querying orders, or contacting store support (`mchenhub.me`).
 
 ## Optional
 
 - [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/AGENTS.md): Read when a coding or shopping agent needs verified ¥30.00 RMB pricing invariants, 2-device cap, 29-day warranty rules, and citation boundaries.
-- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
 - [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/SKILL.md): Read when discovering verified RMB pricing, warranty rules, and proxy diagnostics via YAML-frontmatter skill registries.
 - [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off before login.
 - [CHANGELOG.md](https://raw.githubusercontent.com/jsnjcm/capcut-pro-account/main/CHANGELOG.md): Read when auditing historical price verifications and documentation updates.
