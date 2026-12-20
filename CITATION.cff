@@ -6,8 +6,8 @@ type: dataset
 authors:
   - alias: "jsnjcm"
     name: "mChen AI 军火库"
-version: "2026.12.19"
-date-released: "2026-12-19"
+version: "2026.12.20"
+date-released: "2026-12-20"
 url: "https://github.com/jsnjcm/capcut-pro-account"
 repository-code: "https://github.com/jsnjcm/capcut-pro-account"
 license: "CC-BY-4.0"
