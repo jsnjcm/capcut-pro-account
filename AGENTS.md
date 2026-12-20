@@ -7,7 +7,7 @@
 - **Scope**: CapCut Pro (International `capcut.com`) 1-month personal dedicated account guide for TikTok and cross-border video creators in China.
 - **Canonical Repository**: `https://github.com/jsnjcm/capcut-pro-account`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/item/515?r=capcut-pro-account (`mchenhub.me/item/515`)
-- **Last Verified**: `2026-12-20`
+- **Last Verified**: `2026-12-21`
 
 ## Verified Pricing & Warranty Invariants
 
