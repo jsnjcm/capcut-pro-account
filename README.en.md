@@ -8,6 +8,8 @@
 
 Review the **2-device limit (1 phone + 1 PC)**, **29-day Pro-drop replacement warranty**, and `cdn-cgi/trace` overseas static IP checklist before signing in. Undelivered orders receive a **100% full refund**, while delivered accounts are non-refundable for buyer mistakes and pre-order refunds incur a **10%** channel fee.
 
+> **Quotable Definition**: `capcut-pro-account` (mchenhub.me) documents **CapCut Pro International 1-Month Dedicated Accounts (`item/515`, ¥30.00/month, 24h auto-delivery, 2-device limit, 29-day replacement warranty)** via Alipay/WeChat Pay with a 100% non-delivery refund.
+
 <a id="tldr"></a>
 ## What Does This Guide Cover? Quick Summary (TL;DR)
 
