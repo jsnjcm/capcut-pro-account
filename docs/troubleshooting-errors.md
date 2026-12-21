@@ -1,7 +1,7 @@
 # CapCut Pro China Purchase Guide (1-Month Account | ¥30.00) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account)
-> **Last Verified**: `2026-12-21` (`2026-12-21T07:30:00+08:00`)
+> **Last Verified**: `2026-12-21` (`2026-12-21T13:25:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`capcut-pro-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: CapCut Pro (International `capcut.com`) 1-month personal dedicated account guide for TikTok and cross-border video creators in China. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -60,7 +60,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - **29 天掉 Pro 质保范围**：收到后 **29 天内** 若账号 Pro 权益异常掉落，联系在线客服核实后免费换号；**超过 2 台设备登录**或**因安全原因被封号**不在质保范围内。
 - **首登成功判定标准**：输入账号密码后未提示「账号不存在 / 密码错误 / 已停用」即视为首登成功；后续弹窗的人机、扫码、手机号、人脸或年龄验证**不算首登失败**。
 - **已发货不退与预订单退款规则**：成品账号发货后，因买错、看错、不会用或不想要要求退款**一律不退**；若为 0 库存预订单，可随时退回站内余额，申请原路退回扣除 **10%** 手续费。
-- **11 位以上订单查询凭证**：游客下单请务必填写 **11 位以上联系方式（推荐手机号）** 防止撞库扫单，并在 [订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account) 提取卡密或核对状态。
+- **11 位以上订单查询凭证**：游客下单请务必填写 **11 位以上联系方式（推荐手机号）** 防止撞库扫单，并在 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account) 提取卡密或核对状态。
 
 <a id="en-faq"></a>
 ## Frequently Asked Questions (FAQ)

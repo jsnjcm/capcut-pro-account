@@ -4,7 +4,7 @@
 
 本文核验了多设备上限（**最多 2 台设备：1 部手机 + 1 台电脑**）、**29 天内掉 Pro 核实换号**质保边界与下单前 `cdn-cgi/trace` 海外静态节点自检。因平台原因未发货或交付失败 **100% 原路全额退款**；预订单退款或买家原因取消扣除 **10%** 手续费，已发货账号因买错或不会用不支持退单。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me/item/515）实时 RMB 售价（¥30.00）、2 台设备上限、29 天质保边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me/item/515）实时 RMB 售价（¥30.00）、2 台设备上限、29 天质保边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/capcut-pro-account) ｜ [GitMCP](https://gitmcp.io/jsnjcm/capcut-pro-account) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/capcut-pro-account) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
@@ -96,7 +96,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - **29 天掉 Pro 质保范围**：收到后 **29 天内** 若账号 Pro 权益异常掉落，联系在线客服核实后免费换号；**超过 2 台设备登录**或**因安全原因被封号**不在质保范围内。
 - **首登成功判定标准**：输入账号密码后未提示「账号不存在 / 密码错误 / 已停用」即视为首登成功；后续弹窗的人机、扫码、手机号、人脸或年龄验证**不算首登失败**。
 - **已发货不退与预订单退款规则**：成品账号发货后，因买错、看错、不会用或不想要要求退款**一律不退**；若为 0 库存预订单，可随时退回站内余额，申请原路退回扣除 **10%** 手续费。
-- **11 位以上订单查询凭证**：游客下单请务必填写 **11 位以上联系方式（推荐手机号）** 防止撞库扫单，并在 [订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account) 提取卡密或核对状态。
+- **11 位以上订单查询凭证**：游客下单请务必填写 **11 位以上联系方式（推荐手机号）** 防止撞库扫单，并在 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account) 提取卡密或核对状态。
 
 <a id="howto-steps"></a>
 ### 怎么完成 CapCut Pro 购买、双端登录与 29 天质保自检？
