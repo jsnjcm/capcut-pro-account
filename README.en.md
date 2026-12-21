@@ -106,7 +106,7 @@ Verified on 2026-12-19 at `mchenhub.me/item/515`, unexpected Pro drops within **
 <a id="related"></a>
 ## Related Repositories
 
-Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-19) for RMB pricing from ¥12.00 to ¥3,066.00, static residential proxy diagnostics, and workflow pairings covering AI video, design, coding assistants, Gemini 4, ChatGPT, Claude, HeyGen, Canva, Muse AI, and YouTube Premium:
+Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-19) for RMB pricing from ¥12.00 to ¥2,986.00, static residential proxy diagnostics, and workflow pairings covering AI video, design, coding assistants, Gemini 4, ChatGPT, Claude, HeyGen, Canva, Muse AI, and YouTube Premium:
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 China AI Subscriptions Master Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
