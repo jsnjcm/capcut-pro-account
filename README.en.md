@@ -1,7 +1,7 @@
 # CapCut Pro China Purchase Guide (1-Month Account | ¥30.00)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-21T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/515` RMB pricing (¥30.00/mo), 2-device cap, 29-day warranty invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/515` RMB pricing (¥30.00/mo), 2-device cap, 29-day warranty invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/capcut-pro-account) ｜ [GitMCP](https://gitmcp.io/jsnjcm/capcut-pro-account) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/capcut-pro-account) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=capcut-pro-account)
 
 **`capcut-pro-account`** is a verified buying and setup guide by **mChen AI Store (mchenhub.me)** for **CapCut Pro International (`capcut.com`)**, mapping directly to SKU `item/515` (**1-Month Personal Pro Dedicated Account at ¥30.00/month**, 24h auto-delivery, 77+ sold) via Alipay or WeChat Pay—cutting **$19.99/month (~¥145/month)** retail costs by ~79%.
@@ -26,6 +26,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Expected stdout: ip=203.0.113.10 loc=US warp=off (never loc=HK or loc=CN)
 # Exit-code contract (./examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc (CN/HK/MO/RU) or WARP active
 ```
+
+**Output Interpretation**: `warp=off` with non-restricted `loc` exits `0`; `CN/HK/MO/RU` or WARP exits `1`.
 
 > **Runnable Diagnostic Scripts**: [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) (macOS / Linux) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) (Windows PowerShell)
 
