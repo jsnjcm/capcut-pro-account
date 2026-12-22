@@ -1,7 +1,7 @@
 # CapCut Pro China Purchase Guide (1-Month Account | ¥30.00) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account)
-> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T19:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`capcut-pro-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: CapCut Pro (International `capcut.com`) 1-month personal dedicated account guide for TikTok and cross-border video creators in China. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
