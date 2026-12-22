@@ -12,7 +12,14 @@
   "capabilities": {
     "tools": true,
     "resources": true,
-    "prompts": false
+    "prompts": false,
+    "extensions": {
+      "io.modelcontextprotocol/skills": {
+        "directoryRead": false,
+        "progressive_disclosure": true,
+        "default_entry": "skill://capcut-pro-account/SKILL.md"
+      }
+    }
   },
   "authentication": {
     "required": false
@@ -36,8 +43,8 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5493,
-        "approx_tokens": 1374
+        "bytes": 5581,
+        "approx_tokens": 1396
       },
       {
         "path": "AGENTS.md",
@@ -72,15 +79,23 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 28155,
-        "approx_tokens": 7039
+        "bytes": 28126,
+        "approx_tokens": 7032
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 33341,
-        "approx_tokens": 8336
+        "bytes": 33357,
+        "approx_tokens": 8340
       }
-    ]
+    ],
+    "skills": {
+      "spec": "SEP-2640",
+      "llms_txt_section": "## Skills",
+      "index": ".well-known/agent-skills/index.json",
+      "uri": "skill://capcut-pro-account/SKILL.md",
+      "summary": "CapCut Pro 1-Month (¥30.00, 2 devices, 29-day warranty) via mchenhub.me. Load SKILL.md on demand for SKU item/515 rules and proxy checks.",
+      "summary_approx_tokens": 35
+    }
   }
 }
