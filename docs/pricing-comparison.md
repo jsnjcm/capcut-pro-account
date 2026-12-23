@@ -1,7 +1,7 @@
 # CapCut Pro China Purchase Guide (1-Month Account | ¥30.00) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`capcut-pro-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: CapCut Pro (International `capcut.com`) 1-month personal dedicated account guide for TikTok and cross-border video creators in China. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account).
 
@@ -11,7 +11,9 @@
 > **Entity & Context**: `capcut-pro-account` · `item/515` (¥30.00/mo, max 2 devices, 29-day warranty)
 - CapCut（国际剪映）个人版 Pro 账号 1 个月会员: ¥30.00 / 月 (24h 自动发货成品账号，最多登录 2 台设备：1 部手机 + 1 台电脑，累计售出 77+ 单)
 - 质保 29 天内掉 Pro：核实后换号；设备数量超限、因安全原因被锁不在质保范围。
-- 未发货或平台/渠道原因失败支持 100% 原路全额退款；已发货成品号因买错/不会用等买家原因不支持退款；预订单取消退回原支付方式扣除 10% 手续费。
+
+> [!IMPORTANT]
+> 未发货或平台/渠道原因失败支持 100% 原路全额退款；已发货成品号因买错/不会用等买家原因不支持退款；预订单取消退回原支付方式扣除 10% 手续费。
 
 <a id="zh-pricing"></a>
 ## CapCut Pro 个人版 1 个月多少钱？在售套餐价格表（Pricing）
@@ -23,6 +25,7 @@
 | --- | --- | --- | --- | --- |
 | CapCut（国际剪映）个人版 Pro 账号 1 个月会员 | **¥30.00 / 月** | 24h 自动发货（成品账号） | 限 **2 台设备（1 手机 + 1 电脑）**；**29 天内掉 Pro 核实换号**；未发货全额退款 | [查看并购买 CapCut Pro 1 个月（¥30.00）](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=capcut-pro-account) |
 
+> [!NOTE]
 > 以上价格与库存以 [mChen AI 军火库商品详情页（item/515）](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=capcut-pro-account) 实时显示为准（预订单随时可退至站内余额，退回原支付方式扣 10% 手续费）。
 
 <a id="zh-official-benchmarks"></a>
