@@ -1,7 +1,7 @@
 # CapCut Pro China Purchase Guide (1-Month Account | ¥30.00) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
+> **Last Verified**: `2026-12-24` (`2026-12-24T19:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`capcut-pro-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: CapCut Pro (International `capcut.com`) 1-month personal dedicated account guide for TikTok and cross-border video creators in China. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=capcut-pro-account).
 
